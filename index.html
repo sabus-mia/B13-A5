@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Issues Tracker</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<h2>Issues Tracker</h2>
+
+<div>
+
+<input id="searchInput" placeholder="Search Issue">
+<button onclick="searchIssue()">Search</button>
+
+</div>
+
+</nav>
+
+<div class="tabs">
+
+<button onclick="loadAll()">All</button>
+<button onclick="loadOpen()">Open</button>
+<button onclick="loadClosed()">Closed</button>
+
+</div>
+
+<div id="spinner" class="hidden">Loading...</div>
+
+<div id="issue-container" class="grid"></div>
+
+<dialog id="issueModal">
+
+<h3 id="modalTitle"></h3>
+<p id="modalDesc"></p>
+
+<button onclick="closeModal()">Close</button>
+
+</dialog>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+

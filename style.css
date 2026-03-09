@@ -1,0 +1,53 @@
+
+body{
+font-family: Arial;
+background:#f5f5f5;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:15px;
+background:white;
+}
+
+.tabs{
+margin:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+padding:20px;
+}
+
+.card{
+background:rgb(228, 221, 221);
+height: 250px;
+padding:15px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.login-box{
+width:300px;
+margin:100px auto;
+background:white;
+padding:20px;
+text-align:center;
+}
+
+.hidden{
+display:none;
+
+}
+
+
+
+.github-pic {
+    align-items: center;
+    text-align: center;
+
+}
+
